@@ -1,0 +1,6 @@
+{
+  "name": "Tablero Studio",
+  "description": "Analizador profesional de partidas de ajedrez con Stockfish 19 WASM, importación de PGN, historial de Chess.com y Lichess, métricas avanzadas y exportación en PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22201C" />
+      <stop offset="100%" stop-color="#141310" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#96C862" />
+      <stop offset="100%" stop-color="#6F9E3F" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7BA5A" />
+      <stop offset="100%" stop-color="#C48F2D" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="104" fill="url(#bg)" />
+  <rect x="28" y="28" width="456" height="456" rx="84" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="4" />
+  <!-- Subtle 2x2 chessboard badge behind knight -->
+  <g opacity="0.22">
+    <rect x="96" y="96" width="160" height="160" rx="14" fill="#F3F1EC" />
+    <rect x="256" y="96" width="160" height="160" rx="14" fill="#81B64C" />
+    <rect x="96" y="256" width="160" height="160" rx="14" fill="#81B64C" />
+    <rect x="256" y="256" width="160" height="160" rx="14" fill="#F3F1EC" />
+  </g>
+  <!-- Sculpted Knight Silhouette -->
+  <path
+    d="M332 374H178c-10 0-18-8-18-18v-14c0-10 8-18 18-18h14c4-32 18-56 38-76-14-12-30-16-48-10-12 4-22-4-24-16-2-14 4-28 16-38l48-38c8-6 14-16 14-26 0-8 8-14 16-10 14 6 24 14 32 24 44 10 72 48 72 104 0 38-12 68-24 90h14c10 0 18 8 18 18v14c0 10-8 18-18 18z"
+    fill="#F3F1EC"
+  />
+  <path d="M168 394h176c8 0 14 6 14 14v8c0 6-6 12-14 12H168c-8 0-14-6-14-12v-8c0-8 6-14 14-14z" fill="url(#accent)" />
+  <circle cx="216" cy="186" r="9" fill="#161512" />
+  <path d="M276 132l12-26 20 18" fill="none" stroke="url(#gold)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
